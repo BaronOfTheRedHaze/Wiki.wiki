@@ -17,3 +17,7 @@ cd /var/log
 cd ..
 
 cd
+
+mkdir -p  = Skapar en Parent catalog 
+
+T.ex = mkdir -p dir4/dir5/dir6
